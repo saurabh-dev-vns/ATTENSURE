@@ -93,7 +93,7 @@ export function Sidebar({ className }: SidebarProps) {
   const routes = getRoutes()
 
   return (
-    <div className={cn("pb-12 min-h-screen", className)}>
+    <div className={cn("pb-12 min-h-screen relative", className)}>
       <div className="space-y-4 py-4">
         <div className="px-3 py-2">
           <div className="flex items-center gap-2 mb-8">
