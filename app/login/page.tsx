@@ -31,7 +31,6 @@ export default function LoginPage() {
     }
 
     setIsLoading(true)
-    console.log("[v0] Login attempt:", { role })
 
     try {
       // Simulate login process
@@ -40,7 +39,6 @@ export default function LoginPage() {
       // Store user data in localStorage for demo purposes
       const userData = {  role }
       localStorage.setItem("user", JSON.stringify(userData))
-      console.log("[v0] User data stored:", userData)
 
       toast({
         title: "Login Successful",
@@ -49,14 +47,12 @@ export default function LoginPage() {
 
       // Redirect based on role
       if (role === "student") {
-        console.log("[v0] Redirecting to student dashboard")
         router.push("/student/dashboard")
       } else {
-        console.log("[v0] Redirecting to main dashboard")
         router.push("/dashboard")
       }
     } catch (error) {
-      console.error("[v0] Login error:", error)
+      console.error(" Login error:", error)
       toast({
         title: "Login Failed",
         description: "Something went wrong. Please try again.",
